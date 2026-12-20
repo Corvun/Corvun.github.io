@@ -1,1 +1,22 @@
+# Local AI / tool folders
 .qodo/
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Environment & secrets
+.env
+.env*.local
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
